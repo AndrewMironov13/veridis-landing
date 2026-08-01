@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/veridis-landing/favicon.png" />
+    <link rel="apple-touch-icon" href="/veridis-landing/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0c0f" />
+
+    <title>VERIDIS — детейлинг-центр в Дзержинске | Оклейка, полировка, Bi-LED</title>
+    <meta name="description" content="Детейлинг-центр VERIDIS в Дзержинске: защита кузова плёнкой, полировка и керамика, Bi-LED линзы, тонировка, шумоизоляция, химчистка. Рейтинг 5,0 на Яндексе. 30 минут из Нижнего Новгорода." />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="VERIDIS — премиальный детейлинг в Дзержинске" />
+    <meta property="og:description" content="Защита кузова, свет, шумоизоляция и детейлинг. Рейтинг 5,0 на Яндекс.Картах, гарантия 2 года." />
+    <meta property="og:image" content="/veridis-landing/media/hero-on.jpg" />
+
+    <!--
+      Греем только ПЕРВЫЙ кадр hero и ровно той ориентации, что нужна экрану.
+      Раньше здесь стояли hero-off/hero-on 2560px — их hero давно не использует
+      (перешёл на hero-poster-*), и это был лишний мегабайт на каждом заходе.
+      hero-on.jpg нужен карте услуг, но она ниже сгиба — греть её не надо.
+    -->
+    <link rel="preload" as="image" href="/veridis-landing/media/hero-poster-off.jpg" media="(min-width: 901px)" />
+    <link rel="preload" as="image" href="/veridis-landing/media/hero-mobile-poster-off.jpg" media="(max-width: 900px)" />
+
+    <!--
+      Данные подтверждены заказчиком 31.07.2026.
+      ⚠️ Пути в JSON-LD абсолютные и захардкожены под текущий адрес на GitHub
+      Pages: Vite переписывает пути в атрибутах src/href, но НЕ внутри
+      <script type="application/ld+json">. Переедет домен — поправить здесь.
+    -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoDetailing",
+        "name": "VERIDIS",
+        "description": "Детейлинг-центр в Дзержинске: защита кузова плёнкой, полировка и керамика, Bi-LED линзы, тонировка, шумоизоляция.",
+        "image": "https://andrewmironov13.github.io/veridis-landing/media/hero-on.jpg",
+        "logo": "https://andrewmironov13.github.io/veridis-landing/media/logo.png",
+        "telephone": "+79092908525",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ул. Красноармейская, 19",
+          "addressLocality": "Дзержинск",
+          "addressRegion": "Нижегородская область",
+          "addressCountry": "RU"
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+          "opens": "09:00",
+          "closes": "21:00"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "reviewCount": "51"
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="/veridis-landing/assets/index-DkQznbdW.js"></script>
+    <link rel="stylesheet" crossorigin href="/veridis-landing/assets/index-D5sI4kXH.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
