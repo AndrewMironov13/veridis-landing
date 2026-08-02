@@ -10,10 +10,27 @@
     <title>VERIDIS — детейлинг-центр в Дзержинске | Оклейка, полировка, Bi-LED</title>
     <meta name="description" content="Детейлинг-центр VERIDIS в Дзержинске: защита кузова плёнкой, полировка и керамика, Bi-LED линзы, тонировка, шумоизоляция, химчистка. Рейтинг 5,0 на Яндексе. 30 минут из Нижнего Новгорода." />
 
+    <!--
+      ⚠️ og:* и twitter:* обязаны быть АБСОЛЮТНЫМИ URL — Telegram, ВК и WhatsApp
+      относительный путь не разворачивают и просто не покажут картинку. Здесь
+      Vite ничего не подставит: он переписывает src/href, а не content. Значит
+      адрес захардкожен, как и в JSON-LD ниже, и при переезде домена правится
+      в обоих местах.
+      Картинка — hero-on.jpg (2560×1446): og любит широкое и «тяжёлое» превью,
+      а этот кадр уже лежит в сборке под карту услуг, лишнего веса нет.
+    -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VERIDIS" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:url" content="https://andrewmironov13.github.io/veridis-landing/" />
     <meta property="og:title" content="VERIDIS — премиальный детейлинг в Дзержинске" />
     <meta property="og:description" content="Защита кузова, свет, шумоизоляция и детейлинг. Рейтинг 5,0 на Яндекс.Картах, гарантия 2 года." />
-    <meta property="og:image" content="/veridis-landing/media/hero-on.jpg" />
+    <meta property="og:image" content="https://andrewmironov13.github.io/veridis-landing/media/hero-on.jpg" />
+    <meta property="og:image:width" content="2560" />
+    <meta property="og:image:height" content="1446" />
+    <meta property="og:image:alt" content="Автомобиль в боксе детейлинг-центра VERIDIS" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://andrewmironov13.github.io/veridis-landing/" />
 
     <!--
       Греем только ПЕРВЫЙ кадр hero и ровно той ориентации, что нужна экрану.
@@ -59,8 +76,8 @@
         }
       }
     </script>
-    <script type="module" crossorigin src="/veridis-landing/assets/index-DkQznbdW.js"></script>
-    <link rel="stylesheet" crossorigin href="/veridis-landing/assets/index-D5sI4kXH.css">
+    <script type="module" crossorigin src="/veridis-landing/assets/index-CU0LC9Gk.js"></script>
+    <link rel="stylesheet" crossorigin href="/veridis-landing/assets/index-C5vTTe5J.css">
   </head>
   <body>
     <div id="root"></div>
