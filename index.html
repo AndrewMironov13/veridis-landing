@@ -2,110 +2,25 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/veridis-landing/favicon.png" />
-    <link rel="apple-touch-icon" href="/veridis-landing/apple-touch-icon.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0a0c0f" />
-
-    <title>VERIDIS — детейлинг-центр в Дзержинске | Оклейка, полировка, Bi-LED</title>
-    <meta name="description" content="Детейлинг-центр VERIDIS в Дзержинске: оклейка авто и зон риска, тонировка атермальной плёнкой и «хамелеон», полировка авто, керамика и жидкое стекло, установка Bi-LED линз, ремонт фар и фонарей, шумоизоляция, химчистка салона. Рейтинг 5,0 на Яндексе." />
-
+    <title>VERIDIS — сайт переехал на veridis52.ru</title>
     <!--
-      Запросы прислал заказчик 04.08.2026. Держать их ТОЛЬКО здесь бессмысленно:
-      Google keywords игнорирует, Яндекс учитывает слабо. Поэтому те же
-      формулировки заведены в видимый текст (список услуг, подписи в галерее)
-      и в JSON-LD ниже — работает именно это, а тег идёт довеском.
+      Эта копия жила на GitHub Pages, пока у заказчика не было своего домена.
+      Выключить Pages через API GitHub не даёт, а просто оставить копию нельзя:
+      тот же текст на двух адресах — дубль, который отбирает позиции у боевого
+      сайта. Поэтому страница осталась, но уводит на veridis52.ru.
+      Ссылки, которые уже разошлись по переписке, продолжают работать.
     -->
-    <meta name="keywords" content="оклейка авто, оклейка зон риска, оклейка крыши чёрной плёнкой, оклейка фар и фонарей, тонировка, тонировка атермальной плёнкой, тонировка хамелеон, химчистка салона, химчистка грузовиков, установка Bi-LED линз, ремонт фар и фонарей, установка билед, полировка авто, керамика, жидкое стекло, твёрдый воск, шумоизоляция автомобиля, детейлинг Дзержинск, детейлинг-центр Дзержинск" />
-
-    <!--
-      ⚠️ og:* и twitter:* обязаны быть АБСОЛЮТНЫМИ URL — Telegram, ВК и WhatsApp
-      относительный путь не разворачивают и просто не покажут картинку. Здесь
-      Vite ничего не подставит: он переписывает src/href, а не content. Значит
-      адрес захардкожен, как и в JSON-LD ниже, и при переезде домена правится
-      в обоих местах.
-      Картинка — hero-on.jpg (2560×1446): og любит широкое и «тяжёлое» превью,
-      а этот кадр уже лежит в сборке под карту услуг, лишнего веса нет.
-    -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="VERIDIS" />
-    <meta property="og:locale" content="ru_RU" />
-    <meta property="og:url" content="https://andrewmironov13.github.io/veridis-landing/" />
-    <meta property="og:title" content="VERIDIS — премиальный детейлинг в Дзержинске" />
-    <meta property="og:description" content="Защита кузова, свет, шумоизоляция и детейлинг. Рейтинг 5,0 на Яндекс.Картах, гарантия 2 года." />
-    <meta property="og:image" content="https://andrewmironov13.github.io/veridis-landing/media/hero-on.jpg" />
-    <meta property="og:image:width" content="2560" />
-    <meta property="og:image:height" content="1440" />
-    <meta property="og:image:alt" content="Автомобиль в боксе детейлинг-центра VERIDIS" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="canonical" href="https://andrewmironov13.github.io/veridis-landing/" />
-
-    <!--
-      Греем только ПЕРВЫЙ кадр hero и ровно той ориентации, что нужна экрану.
-      Раньше здесь стояли hero-off/hero-on 2560px — их hero давно не использует
-      (перешёл на hero-poster-*), и это был лишний мегабайт на каждом заходе.
-      hero-on.jpg нужен карте услуг, но она ниже сгиба — греть её не надо.
-    -->
-    <link rel="preload" as="image" href="/veridis-landing/media/hero-poster-off.jpg" media="(min-width: 901px)" />
-    <link rel="preload" as="image" href="/veridis-landing/media/hero-mobile-poster-off.jpg" media="(max-width: 900px)" />
-
-    <!--
-      Данные подтверждены заказчиком 31.07.2026.
-      ⚠️ Пути в JSON-LD абсолютные и захардкожены под текущий адрес на GitHub
-      Pages: Vite переписывает пути в атрибутах src/href, но НЕ внутри
-      <script type="application/ld+json">. Переедет домен — поправить здесь.
-    -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "AutoDetailing",
-        "name": "VERIDIS",
-        "description": "Детейлинг-центр в Дзержинске: защита кузова плёнкой, полировка и керамика, Bi-LED линзы, тонировка, шумоизоляция.",
-        "image": "https://andrewmironov13.github.io/veridis-landing/media/hero-on.jpg",
-        "logo": "https://andrewmironov13.github.io/veridis-landing/media/logo.png",
-        "telephone": "+79092908525",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "ул. Красноармейская, 19",
-          "addressLocality": "Дзержинск",
-          "addressRegion": "Нижегородская область",
-          "addressCountry": "RU"
-        },
-        "openingHoursSpecification": {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-          "opens": "09:00",
-          "closes": "21:00"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "reviewCount": "51"
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Услуги детейлинг-центра VERIDIS",
-          "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Оклейка авто антигравийной плёнкой" }, "priceCurrency": "RUB", "price": "25000" },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Оклейка зон риска" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Оклейка крыши чёрной плёнкой" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Оклейка фар и фонарей" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Тонировка атермальной плёнкой и «хамелеон»" }, "priceCurrency": "RUB", "price": "2500" },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Полировка авто" }, "priceCurrency": "RUB", "price": "15000" },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Керамика, жидкое стекло, твёрдый воск" }, "priceCurrency": "RUB", "price": "7000" },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Установка Bi-LED и Tri-LED линз" }, "priceCurrency": "RUB", "price": "25000" },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ремонт фар и фонарей" }, "priceCurrency": "RUB", "price": "3500" },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Шумоизоляция автомобиля" }, "priceCurrency": "RUB", "price": "35000" },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Химчистка салона" }, "priceCurrency": "RUB", "price": "8000" },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Химчистка грузовиков и коммерческого транспорта" }, "priceCurrency": "RUB", "price": "15000" }
-          ]
-        }
-      }
-    </script>
-    <script type="module" crossorigin src="/veridis-landing/assets/index-LPkMouiM.js"></script>
-    <link rel="stylesheet" crossorigin href="/veridis-landing/assets/index-iMQKqNpr.css">
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="https://veridis52.ru/" />
+    <meta http-equiv="refresh" content="0; url=https://veridis52.ru/" />
+    <script>location.replace('https://veridis52.ru/' + location.hash);</script>
+    <style>
+      body { margin:0; min-height:100vh; display:grid; place-items:center;
+             background:#0a0c0f; color:#e8eaed; font:16px/1.6 -apple-system, system-ui, sans-serif; }
+      a { color:#e0a868; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <p>Сайт VERIDIS переехал: <a href="https://veridis52.ru/">veridis52.ru</a></p>
   </body>
 </html>
